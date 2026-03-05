@@ -1,0 +1,40 @@
+{
+  "name": "pipedrive-mcp-server",
+  "version": "1.0.0",
+  "description": "Pipedrive MCP server for Claude Desktop — manage deals, leads, contacts, activities, and pipelines via natural language",
+  "keywords": [
+    "pipedrive",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "claude-desktop",
+    "crm",
+    "pipedrive-api",
+    "ai-tools"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/synapseteam/Pipedrive-MCP-Server"
+  },
+  "license": "MIT",
+  "author": "Roman Barbotkin",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "axios": "^1.7.9",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
